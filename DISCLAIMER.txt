@@ -1,0 +1,80 @@
+FINESSE DE-ESSER — DISCLAIMER & TERMS OF USE
+=============================================
+
+Version 1.0
+
+Please read this before installing or using Finesse De-esser ("the Software").
+By using the Software you agree to the terms below.
+
+
+NO WARRANTY
+-----------
+The Software is provided "AS IS", without warranty of any kind, express or
+implied, including but not limited to the warranties of merchantability,
+fitness for a particular purpose, and non-infringement. The entire risk as to
+the quality and performance of the Software is with you.
+
+
+LIMITATION OF LIABILITY
+-----------------------
+In no event shall the author be liable for any claim, damages, or other
+liability — whether in an action of contract, tort, or otherwise — arising
+from, out of, or in connection with the Software or the use or other dealings
+in the Software. This includes, without limitation, any loss of data, loss of
+audio material, damage to recordings or projects, lost time, or any direct,
+indirect, incidental, special, or consequential damages.
+
+
+YOUR AUDIO AND YOUR DATA
+------------------------
+- Always keep backups of your original recordings. The Software is designed
+  not to modify your source files — it writes a new file with a "_deessed"
+  suffix — but you are responsible for keeping safe copies of anything you
+  value.
+- The Software processes audio on your own machine. It does not upload,
+  transmit, or collect your audio or any personal data.
+- You are responsible for confirming that exported files meet your own
+  technical and quality requirements before relying on them.
+
+
+UNSIGNED APPLICATION
+--------------------
+This build is not signed or notarised by Apple. On first launch, macOS
+Gatekeeper will warn that the developer cannot be verified. This is expected
+for independent software and does not indicate the app is unsafe. To open it,
+right-click (or Control-click) the app and choose "Open", then confirm. If
+macOS reports the app as "damaged", this is the same Gatekeeper restriction;
+it can be cleared by running, in Terminal:
+
+    xattr -dr com.apple.quarantine "/Applications/Finesse De-esser.app"
+
+You install and run the Software at your own discretion.
+
+
+INTENDED USE
+------------
+Finesse De-esser is a tool for detecting and reducing sibilance ("ess" sounds)
+in audio recordings. Results depend on your source material and settings.
+The Software assists with, but does not guarantee, any particular audio
+outcome. Critical listening and your own judgement remain essential.
+
+
+THIRD-PARTY COMPONENTS
+----------------------
+The Software is built with open-source components including Python, PyQt6,
+NumPy, SciPy, libsndfile (via soundfile), and PortAudio (via sounddevice).
+These remain the property of their respective authors and are used under their
+respective licences.
+
+
+SUPPORT
+-------
+This is independently developed software offered without any obligation of
+support, updates, or maintenance. Feedback is welcome but no response or fix is
+guaranteed.
+
+If you find the Software useful, you can support its development here:
+    https://buymeacoffee.com/terrydon
+
+
+© 2026 Terry Donoghue. All rights reserved.
